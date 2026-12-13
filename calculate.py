@@ -8,6 +8,8 @@ def calculate(a:float, b:float, operation:str) -> float:
             return a * b
         elif operation == "/":
             return a / b
+        elif operation == "%":
+            return a % b
         else:
             return "Неправильна операція"
         
