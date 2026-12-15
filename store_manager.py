@@ -57,4 +57,5 @@ print(total_value(products))
 delete_product(products, "Mouse")
 show_products(products)
 
-print("000")
+for i in range(1, 5):
+    print(i, "=")
