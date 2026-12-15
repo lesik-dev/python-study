@@ -57,3 +57,4 @@ print(total_value(products))
 delete_product(products, "Mouse")
 show_products(products)
 
+print("000")
