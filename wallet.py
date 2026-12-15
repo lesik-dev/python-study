@@ -63,4 +63,4 @@ wallet.save_to_file("expenses.txt")
 
 wallet.load_from_file("expenses.txt")
 print(f"Після завантаження з файлу транзакцій: {len(wallet)}")
-print("Плюс цей рядок")
+
