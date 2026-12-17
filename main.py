@@ -15,6 +15,9 @@ class Subject:
     def __eq__(self, other):
         return self.pages == other.pages
     
+    def result(self, other):
+        return self.pages - other.pages
+    
     
 sb1 = Subject("math", 2)
 sb2 = Subject("english")
@@ -26,3 +29,6 @@ print(len(sb2))
 print(repr(sb1))
 print(repr(sb2))
 print(sb1 == sb2)
+
+print(sb1.result(sb2))
+print("hed")
