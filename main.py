@@ -32,3 +32,5 @@ print(sb1 == sb2)
 
 print(sb1.result(sb2))
 print("hed")
+
+print("Кінець")
